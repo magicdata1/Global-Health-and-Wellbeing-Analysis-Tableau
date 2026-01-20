@@ -82,7 +82,7 @@ Data Volume: It demonstrates that the dataset is balanced, ensuring that health 
 
 ---
 
-## Core Business & Health Insights
+## Core Business and Health Insights
 
 * **Longevity Evolution:** The consistent rise in **Life Expectancy** across all demographics confirms the success of global health interventions and improved living standards over the last two decades.
 * **The BMI Paradox:** While average BMI is rising globally, its impact on mortality is heavily mitigated in high-income regions by advanced healthcare, whereas emerging markets show a stronger correlation between physical metrics and life expectancy.
